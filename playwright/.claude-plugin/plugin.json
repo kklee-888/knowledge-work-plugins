@@ -1,0 +1,8 @@
+{
+  "name": "playwright",
+  "version": "0.1.0",
+  "description": "Automate and inspect real web pages with Microsoft's Playwright MCP server. Navigate, click, fill forms, and take screenshots or accessibility snapshots — for QA, scraping, and testing live sites.",
+  "author": {
+    "name": "Anthropic"
+  }
+}

@@ -442,6 +442,12 @@
       "description": "View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures — then download the annotated copy."
     },
     {
+      "name": "playwright",
+      "displayName": "Playwright",
+      "source": "./playwright",
+      "description": "Automate and inspect real web pages with Microsoft's Playwright MCP server. Navigate, click, fill forms, and take screenshots or accessibility snapshots — for QA, scraping, and testing live sites."
+    },
+    {
       "name": "box",
       "displayName": "Box",
       "description": "Work with your Box content directly from Claude Code — search files, organize folders, collaborate with your team, and use Box AI to answer questions, summarize documents, and extract data without leaving your workflow.",
